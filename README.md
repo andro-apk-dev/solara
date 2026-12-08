@@ -29,18 +29,21 @@ o	Facilitate sending and receiving SLR tokens using smart contracts.
 4.	Event tracking for real-time updates:
 o	Track transactions and token transfers using smart contract events.
 o	Provide users with real-time updates of their balances and energy trading activity.
+
 Significance of the Project
 Solara is significant for multiple reasons:
 •	Promotes renewable energy adoption: By simplifying energy trading, more households may invest in renewable energy.
 •	Encourages decentralized energy markets: Empowers small-scale producers to participate in energy trading without relying on utility companies.
 •	Enhances transparency and trust: Immutable blockchain records ensure accurate tracking of energy production, consumption, and trading.
 •	Reduces costs and delays: Smart contracts automate settlements, removing intermediaries and reducing transaction fees.
+
 Scope of the Project
 The scope of Solara includes:
 •	Energy tokenization: All energy units are represented by SLR tokens.
 •	Wallet management: Users can manage, send, and receive tokens securely.
 •	Transaction management: Smart contracts handle buy, sell, and transfer operations.
 •	Real-time event tracking: Users receive instant updates on token movements and transactions.
+
 Future Scope:
 •	Integration with IoT devices for real-time energy production data.
 •	Mobile applications for convenient access.
