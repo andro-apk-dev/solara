@@ -1,0 +1,27 @@
+
+# Node.js dependencies
+node_modules/
+**/node_modules/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Build output
+dist/
+build/
+coverage/
+
+# Local secrets
+.env
+.env.*
+!.env.example
+serviceAccountKey.json
+firebase-adminsdk*.json
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
