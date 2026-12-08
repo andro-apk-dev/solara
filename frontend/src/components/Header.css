@@ -1,0 +1,238 @@
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px;
+    background: rgba(10, 10, 10, .8);
+    position: sticky;
+    top: 0;
+    z-index: 80;
+    background-filter:blur(10px);
+}
+.logo{
+    font-size: 35px !important;
+    font-weight: bold;
+    color: #00ffff;
+    background: linear-gradient(90deg,#00ffff,#ff00ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.slogan{
+    font-size: 9px !important;
+    font-weight: bold;
+    color: #00ffff;
+    background: linear-gradient(90deg,#00ffff,#ff00ff);
+    -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+nav {
+    max-width: 100%;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 8px;
+    position: relative;
+    
+}
+nav ul li{
+    position: relative;
+    padding: 10p 0;
+}
+nav ul li a{
+    font-size: 12px;
+    font-weight: bold;
+    transition: color 0.3s;
+   
+}
+nav ul li a:hover{
+    color: #ff00ff;
+}
+.submenu {
+    position: absolute;
+    flex-direction: column;
+    top: 100%;
+    left: 0;
+    border-radius: 5px;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(1px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    min-width: 200px;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    z-index: 1000;
+    padding: 0.5rem 0;
+    margin: 0;
+    list-style: none;
+    
+  }
+  .submenu.active {
+    opacity: 1;
+    visibility: visible;
+  }
+  .submenu-item a {
+    display: block;
+    padding: 0.75rem 1rem;
+    color: linear-gradient(135deg,#00ffff,#ff00ff);
+    text-decoration: none;
+    transition: background 0.2s ease;
+  }
+  .submenu-item:hover a {
+    background-color: linear-gradient(135deg,#00ffff,#ff00ff);
+    color: greenyellow;
+  }
+.header-right{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.signin-button{
+    padding: 10px 10px;
+    background: linear-gradient(135deg,#00ffff,#ff00ff);
+    color: #0a0a0a;
+    border-radius: 20px;
+    font-size: 12px ;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition:transform 0.3s, box-shadow 0.3s;
+}
+.signin-button:hover{
+    transform: scale(1.1);
+    box-shadow: 0 0 20px rgba(255, 0, 255, 0.8);
+}
+.create-button{
+    padding: 10px 10px;
+    background: linear-gradient(135deg,#0a0a0a,#ff00ff);
+    color: #FFFFFF;
+    border-radius: 20px;
+    font-size: 12px ;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition:transform 0.3s, box-shadow 0.3s;
+}
+.create-button:hover{
+    transform: scale(1.1);
+    box-shadow: 0 0 10px rgba(255, 0, 255, 0.8);
+}
+.settings-container {
+    position: relative;
+    display: inline-block;
+}
+.settings-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+}
+.settings-icon {
+    width: 25px;
+    height: 25px;
+    transition: transform 0.2s;
+}
+.settings-button:hover .settings-icon {
+    transform: rotate(90deg);
+}
+.settings-menu {
+    position: absolute;
+    right: 0;
+    top: 40px;
+    background: rgba(10, 10, 10, 0.9);
+    border-radius: 5px;
+    padding: 8px 0;
+    list-style: none;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.3);
+    min-width: 150px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    z-index: 1000;
+}
+.settings-menu li {
+    padding: 10px;
+    color: white;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.settings-container:hover .settings-menu {
+    opacity: 1;
+    visibility: visible;
+}
+.settings-menu li {
+    padding: 10px;
+    color: white;
+    cursor: pointer;
+    transition: background 0.2s;
+    text-align: left;
+    font-size: 13px;
+    font-weight: bold;
+}
+.settings-menu li:hover a{
+    color: greenyellow;
+    
+}
+.user-info{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.user-avatar{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.avatar-circle{
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    background: linear-gradient(135deg, #00ffff, #ff00ff);
+    border-radius: 50%;
+}
+.user-name{
+    font-size: 15px;
+    font-weight: bold;
+}
+
+@media(max-width:768px){
+    .header-right{
+        gap: 12px;
+    }
+    .signin-icon{
+        height: 20px;
+    }
+    .signin-button{
+        padding: 8px 16px;
+        font-size: 12px;
+    }
+    nav ul{
+        flex-direction: column;
+        position: static;
+    }
+    nav ul ul.submenu{
+        position: static;
+        background: rgba(20,20,20,0.9);
+        box-shadow: none;
+        opacity: 1;
+        visibility: visible;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease;
+    }
+    nav ul li:hover > ul.submenu {
+        max-height: 500px;
+    }
+    
+    nav ul ul.submenu li a {
+        padding-left: 30px;
+        font-size: 13px;
+    }
+}
