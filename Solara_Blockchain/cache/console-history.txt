@@ -1,0 +1,7 @@
+.exit
+const token = await ethers.getContractAt("SolaraToken","0x5FbDB2315678afecb367f032d93F642f64180aa3")
+const token = await ethers.getContractAt("SolaraToken","0x3C88f678ab6738b55431cDE810f35F157B7919d6")
+const token = await ethers.getContractAt("SolaraToken","0x5FbDB2315678afecb367f032d93F642f64180aa3")
+.exit
+exit
+const SolaraToken = await ethers.getContractAt("SolaraToken", "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0");await SolaraToken.totalSupply();
