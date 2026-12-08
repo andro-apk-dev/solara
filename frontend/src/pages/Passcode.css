@@ -1,0 +1,93 @@
+
+.passcode-container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh; /* Shrunk from 100vh */
+  padding-top: 10px; /* Shift box upward */
+  background: rgba(10, 10, 10, 0.5);
+  backdrop-filter: blur(3px);
+}
+.passcode-container h2{
+  margin-bottom: 10px;
+  font-size: 1.6rem;
+  font-weight: bold;
+  text-align: center;
+  background: linear-gradient(90deg, #ff00ff, #00ffff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.passcode-box {
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(10px);
+  border-radius: 10px;
+  padding: 1.5rem;
+  width: 300px;
+  border: 1px solid rgba(0, 255, 255, 0.5);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.passcode-container p{
+    font-size: 14px;
+    color: #ffffff;
+    margin-bottom:15px ;
+}
+.passcode-timer {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  font-size: 12px;
+  margin-bottom: 15px;
+  color: white;
+}
+input[type="text"]{
+    width: 100%;
+    padding: 12px 5px;
+    font-size: 14px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    text-align: center;
+    outline: none;
+    transition: border 0.3s ease-in-out;
+}
+input[type="text"]:focus{
+    border-color:#007BFF ;
+}
+button{
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: bold;
+    color: white;
+    background: #007BFF;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s ease-in-out;
+}
+button:hover{
+    background: #0056B3;
+}
+button:disabled{
+    background: #CCC;
+    cursor: not-allowed;
+}
+.error{
+    color: red;
+    font-size: 14px;
+    margin-top: 10px;
+}
+.timer-label {
+  font-weight: bold;
+}
+
+.timer-value {
+  color: #00ffff;
+}
+@media(max-width:500px){
+    .passcode-container{
+        width: 90%;
+        padding: 15px;
+    }
+}

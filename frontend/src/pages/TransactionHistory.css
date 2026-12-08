@@ -1,0 +1,71 @@
+.history-container{
+    padding: 19px;
+    display: flex;
+    flex-direction: column;
+    background: rgba(0, 0, 0, 0.9);
+    backdrop-filter: blur(8px);
+    align-items: center;
+    min-height: 100vh;
+}
+.title{
+    font-size: 40px;
+    font-weight: bold;
+    color: #00ffff;
+    padding: 5px;
+    align-items: center;
+}
+.history-table{
+    width: 100%;
+    max-width: 800px;
+    border-collapse:collapse ;
+    background: rgba(0, 0, 0, 0.9);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    font-size: 13px;
+}
+.trade-table th,.trade-table td{
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #111010;
+}
+.trade-table th{
+    background: #011111;
+    color: white;
+}
+.history-table .received {
+    color: #00C853;
+    font-weight: bold;
+  }
+  
+  .history-table .sent {
+    color: #D32F2F;
+    font-weight: bold;
+  }
+  
+  .history-table .completed {
+    color: #00C853;
+  }
+  .history-table .pending {
+    color: #FF9800;
+  }
+  .download-btn {
+  background: linear-gradient(90deg, #00ffff, #ff00ff);
+  color: #fff;
+  padding: 8px 14px;
+  font-size: 14px;
+  max-width: 150px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+  
+}
+.download-btn:hover {
+  opacity: 0.85;
+}
+  .no-data {
+    text-align: center;
+    padding: 20px;
+    font-size: 16px;
+    color: #777;
+  }

@@ -1,0 +1,134 @@
+.sell-energy-container{
+  background-color: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(8px);
+}
+.sell-energy-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  min-width: 100vh;
+  min-height: 100vh;
+  padding: 30px;
+  gap: 30px;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+}
+.sell-energy-table{
+  width: 100%;
+  border-collapse: collapse;
+  border-color: transparent;
+  background: transparent;
+  margin-top: 0px;
+}
+.sell-energy-table td,
+.sell-energy-table th {
+  margin-top: 0px;
+  font-size: 14px;
+  font-weight: bold;
+  text-align: center;
+  padding: 5px;
+  border: transparent;
+  margin-bottom: 5px;
+}
+.sell-energy-form{
+  backdrop-filter: blur(8px);
+  background: rgba(0, 0, 0, 0.5);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+.sell-energy-orders {
+  backdrop-filter: blur(8px);
+  background: rgba(0, 0, 0, 0.5);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.sell-energy-form h2,
+.sell-energy-orders h2 {
+  margin-bottom: 20px;
+  font-size: 1.4rem;
+  color: #1bb6e6;
+}
+
+.sell-energy-form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.sell-energy-form input{
+  width: 95%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  outline: none;
+}
+.sell-energy-form select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  outline: none;
+}
+
+.sell-energy-form input:focus,
+.sell-energy-form select:focus {
+  border-color: #4cafef;
+  box-shadow: 0 0 6px rgba(76, 175, 239, 0.3);
+}
+
+.sell-energy-form button {
+  width: 100%;
+  padding: 12px;
+  background: #4cafef;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.sell-energy-form button:hover:not(:disabled) {
+  background: #3a9edb;
+}
+
+.sell-energy-orders table {
+  width: 100%;
+  font-size: 14px;
+  border-collapse: collapse;
+}
+
+.sell-energy-orders th,
+.sell-energy-orders td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+}
+
+.sell-energy-orders th {
+  background: #f5f5f5;
+  font-weight: 600;
+}
+.no-border{
+  flex-direction: row;
+  display: grid;
+}
+.sell-energy-table-btn {
+  background: #f44336;
+  color: white;
+  border: none;
+  font-size: 0.6rem;
+  padding: 6px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.sell-energy-cancel-btn:hover {
+  background: #d32f2f;
+}

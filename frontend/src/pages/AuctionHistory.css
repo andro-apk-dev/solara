@@ -1,0 +1,56 @@
+.auction-history-container {
+  background: rgba(0, 0, 0, 0.9);
+  background-color: blur(8px);
+  min-height: 100vh ;
+  padding: 20px;
+}
+
+.title {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.auction-grid {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+}
+
+.auction-box {
+  flex: 1;
+  background: rgba(0, 0, 0, 0.9);
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.auction-box h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: aqua;
+}
+
+.auction-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.auction-table th,
+.auction-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.auction-table th {
+  background-color: #79ce7c;
+  color: white;
+}
+
+.no-data {
+  text-align: center;
+  padding: 15px;
+  color: #777;
+  font-style: italic;
+}

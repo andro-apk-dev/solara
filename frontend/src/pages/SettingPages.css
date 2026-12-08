@@ -1,0 +1,82 @@
+.settings-pages-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem;
+  min-height: 100vh;
+  background: rgba(0, 0, 0, 0.9);
+  backdrop-filter: blur(8px);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  color: white;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.settings-pages-container h1 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.settings-pages-form {
+  display: flex;
+  flex-direction: row;    /* horizontal layout */
+  gap: 1.5rem;            /* spacing between boxes */
+  width: 100%;
+  justify-content: center;
+  flex-wrap: wrap;        /* wrap on smaller screens */
+}
+
+.settings-box {
+  background: rgba(255,255,255,0.05);
+  padding: 1rem;
+  border-radius: 10px;
+  width: 250px;           /* smaller fixed size */
+  flex: 0 0 auto;         /* don’t stretch */
+}
+
+.settings-box h2 {
+  margin-bottom: 0.8rem;
+  font-size: 1.1rem;
+  color: #00c3ff;
+}
+
+.settings-box label {
+  display: block;
+  margin: 0.3rem 0 0.2rem;
+  font-size: 0.9rem;
+}
+
+.settings-box input,
+.settings-box select {
+  width: 90%;
+  padding: 10px;
+  margin-bottom: 0.8rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 0.9rem;
+  color: black;
+}
+
+.settings-box input:disabled {
+  background: #eee;
+  color: #666;
+  cursor: not-allowed;
+}
+
+.save-btn {
+  margin-top: 1rem;
+  padding: 10px 16px;
+  font-size: 0.95rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #007bff;
+  color: white;
+  transition: background 0.3s ease;
+}
+
+.save-btn:hover {
+  background: #0056b3;
+}

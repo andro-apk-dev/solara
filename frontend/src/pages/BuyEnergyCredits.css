@@ -1,0 +1,113 @@
+.buy-energy-credits-container {
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.9);
+  background-color: blur(8px);
+  gap: 20px;
+  width: 100%;
+  min-height: 100vh;
+  margin-top: 0;
+}
+
+.buy-energy-credits-container-page-title {
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 0;
+    -webkit-text-fill-color: transparent;
+    -webkit-backdrop-filter: text;
+}
+.buy-energy-credits-wallet-balance {
+    font-size: 19px;
+    font-weight: bold;
+    color: aliceblue;
+    margin-top: 0;
+    align-items: right;
+    margin-bottom: 10px;
+  
+}
+.buy-energy-credits-tables-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 10px;
+}
+
+.buy-energy-credits-energy-card {
+  background: rgba(0, 0, 0, 0.4);
+  background-color: blur(8px);
+  border-radius: 12px;
+  padding: 15px;
+}
+
+.buy-energy-credits-energy-title {
+  text-align: center;
+  font-size: 19px;
+  color: #0db4d1;
+  margin-bottom: 10px;
+}
+
+.buy-energy-credits-energy-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.buy-energy-credits-energy-table th,
+.buy-energy-credits-energy-table td {
+  border: 1px solid #ddd;
+  padding: 6px;
+  text-align: left;
+  font-size: 11px;
+  border: none;
+}
+
+.buy-energy-credits-energy-table th {
+  background: #0077b6;
+  color: white;
+}
+
+.buy-energy-credits-buy-btn {
+  padding: 3px 6px;
+  background: #00b4d8;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 12px;
+}
+
+.buy-energy-credits-buy-btn:hover {
+  background: #0077b6;
+}
+.buy-energy-credits-dialog-overlay {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+  background-color: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.buy-energy-credits-dialog-box {
+  background: black;
+ 
+  padding: 20px;
+  border-radius: 12px;
+  width: 400px;
+  text-align: center;
+}
+
+.buy-energy-credits-dialog-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.buy-energy-credits-dialog-actions button {
+  padding: 10px 15px;
+  border: none;
+  margin-right: 5px;
+  border-radius: 8px;
+  cursor: pointer;
+}

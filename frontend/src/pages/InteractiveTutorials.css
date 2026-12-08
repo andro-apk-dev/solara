@@ -1,0 +1,51 @@
+.interactive-tutorials-container {
+  display: flex;
+  min-height: 100vh;
+  background: rgba(0, 0, 0, 0.9);
+  color: #fff;
+}
+
+.tutorials-sidebar {
+  width: 20%;  /* Left panel */
+  background: rgba(0, 0, 0, 0.7);
+  padding: 10px;
+  border-right: 2px solid #f8f5f8;
+}
+
+.tutorials-sidebar h2 {
+  font-size: 15px;
+  margin-bottom: 15px;
+  color: #fffbff;
+}
+
+.tutorials-sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.tutorials-sidebar li {
+  cursor: pointer;
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+
+.tutorials-sidebar li:hover {
+  background: rgba(255, 0, 255, 0.2);
+}
+
+.active-step {
+  background: rgba(255, 0, 255, 0.4);
+}
+
+.tutorials-content {
+  width: 80%;  /* Right panel */
+  padding: 40px;
+}
+
+.tutorials-content h1 {
+  font-size: 28px;
+  margin-bottom: 15px;
+  color: #00ffff;
+}

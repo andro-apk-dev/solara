@@ -1,0 +1,80 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+.contact-container{
+   height: 100%;
+   width: 100%;
+   background:rgba(0 , 0, 0, 0.9);
+   backdrop-filter: blur(8px);
+}
+.contact-us-container{
+    text-align: center;
+    padding: 20px;
+    max-width: 600px;
+    margin: auto;
+    min-height: 100vh;
+    background: rgba(10 , 10, 10, 0.5);
+    backdrop-filter: blur(3px);
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0 , 0, 0, 0.1);
+}
+h1{
+    font-size: 40px;
+    color: #ff00ff;
+}
+p{
+    font-size: 16px;
+    color: #00ffff;
+}
+.contact-info div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 18px;
+    margin: 10px 0;
+}
+.contact-form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 20px;
+    text-align: left;
+}
+.contact-form input{
+    text-align: left !important;
+}
+.contact-form textarea{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+   
+}
+.contact-form textarea{
+    height: 100px;
+}
+.contact-form button{
+    background-color: #ff00ff;
+    color: wheat;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.social-links{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+.social-links a{
+    font-size: 24px;
+    color: #333;
+    transition: transform 0.2s;
+}
+.social-links a:hover{
+    transform: scale(1.2);
+    color: #00ffff;
+}

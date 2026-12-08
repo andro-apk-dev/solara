@@ -1,0 +1,82 @@
+.trade-history-container{
+    padding: 19px;
+    background-color:rgba(0, 0, 0, 0.9) ;
+    backdrop-filter: blur(8px);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.trade-title{
+    font-size: 30px;
+    font-weight: bold;
+    color: #00ffff;
+    background: linear-gradient(90deg, #00ffff, #ff00ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    align-items: center;
+}
+.downlodcsv{
+    display: flex;
+    justify-content: flex-end;
+    font-size: 25px;
+    font-weight: bold;
+    color: #00ffff;
+    transition: 0.3s;
+    cursor: pointer;
+} 
+.filter-buttons{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.filter-buttons button{
+    padding: 8px 16px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.filter-buttons .active{
+    background: #00ffff;
+    color: #ff00ff;
+}
+.trade-table{
+    width: 100%;
+    max-width: 90%;
+    border-collapse:collapse ;
+    background-color:rgba(0, 0, 0, 0.9) ;
+    backdrop-filter: blur(8px);
+    border-radius: 10px;
+    overflow: hidden;
+}
+.trade-table th,.trade-table td{
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+.trade-table th{
+    background: #00ffff;
+    color: white;
+}
+.trade-table .buy{
+    color: #00C853;
+    font-weight: bold;
+}
+.trade-table .sell{
+    color: #D32F2F;
+  font-weight: bold;
+}
+.trade-table .completed{
+    color: #00C853;
+}
+.trade-table .pending{
+    color: #ff9800;
+}
+.no-data{
+    text-align: center;
+    padding: 20px;
+    font-size: 16px;
+    color: #777;
+}

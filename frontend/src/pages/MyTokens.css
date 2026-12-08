@@ -1,0 +1,97 @@
+.tokens-container {
+  display: flex;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.9);
+  gap: 10px;
+  width: 100%;
+  min-height: 100vh;
+  margin-top: 0;
+  flex-direction: column;
+}
+
+.page-title {
+  text-align: center;
+}
+
+.token-balance {
+  font-size: 15px;
+  font-weight: bold;
+  color: #0eb5d3;
+}
+.balance-card {
+  background: rgba(0, 0, 0, 0.4); 
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-radius: 12px;
+  min-width: 200px;
+  flex-shrink: 0;
+}
+.wallet-balance-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  gap: 20px;
+  margin-top: 0px;
+}
+.pie-chart-container{
+    background: rgba(0, 0, 0, 0.4); 
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-radius: 12px;
+    width: 350px;
+    height: 200px;
+    flex-shrink: 0;
+    margin-bottom: 5px;
+}
+.transactions-section {
+  margin-top: 5px;
+  background: rgba(0, 0, 0, 0.4); 
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-radius: 12px;
+  padding: 5px;
+}
+.table-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+ 
+}
+.table-actions{
+    display: flex;
+    gap: 8px;
+}
+.table-header button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  background: #00b4d8;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.table-header button:hover {
+  background: #0077b6;
+}
+
+.transactions-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.transactions-table th, .transactions-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+  border: none;
+}
+
+.transactions-table th {
+  background: #1e88e5;
+  color: white;
+}

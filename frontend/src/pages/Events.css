@@ -1,0 +1,42 @@
+.events-container{
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.9);
+  background-color: blur(8px);
+  min-height: 100vh;
+}
+.events-box{
+    display: flex;
+    padding: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.event-card{
+    width: 30%;
+    min-width: 250px;
+    background: rgba(0, 0, 0, 0.5);
+    border: 1px solid cyan;
+    text-align: center;
+    padding: 20px;
+    color: white;
+}
+.event-card img{
+  width: 30px;              /* or any fixed small size like 100px */
+  height: 30px;
+  object-fit: cover;
+  border-radius: 50%;       /* Makes it circular */
+  border: 2px solid #f5f11d;
+}
+.event-title{
+    font-size: 16px;
+    color: #ff00ff;
+}
+.event-date{
+    font-size: 16px;
+    color: #ff00ff;
+}
+.events-description{
+    font-size: 14px;
+    color: white;
+    margin-top: 5px;
+}

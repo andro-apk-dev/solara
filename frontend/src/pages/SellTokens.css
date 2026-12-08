@@ -1,0 +1,126 @@
+.sell-tokens-container{
+  display: grid;
+  grid-template-columns: 1fr 2fr; /* left smaller, right larger */
+  background: rgba(0, 0, 0, 0.9);
+  background-color: blur(8px);
+  gap: 20px;
+  width: 100%;
+  min-height: 100vh;
+  padding: 20px;
+  margin-top: 0;
+}
+.sell-tokens-box{
+  background: rgba(0, 0, 0, 0.9);
+  padding: 20px;
+  border-radius: 12px;
+  max-height: 450px;
+}
+.title{
+    font-size: 30px;
+    font-weight: bold;
+    background: linear-gradient(90deg,#00ffff,#ff00ff);
+    align-items: center;
+    -webkit-text-fill-color: transparent;
+    -webkit-backdrop-filter: text;
+}
+.tokens{
+    font-size: 19px;
+    font-weight: bold;
+    color: #111111;
+    align-items: center;
+}
+.info-card{
+    background:linear-gradient(90deg,#00ffff,#ff00ff);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    margin-bottom: 5px;
+}
+.info-card h2{
+    font-size: 18px;
+    color: #010f0f;
+}
+.price{
+    font-size: 20px;
+    font-weight: bold;
+    color: #fdf5fd;
+}
+.sell-form{
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 90%;
+}
+.sell-form label{
+    font-size: 16px;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+    color: #00ffff;
+}
+.sell-form input{
+    width: 90%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ff00ff;
+    border-radius: 5px;
+}
+.total-sale{
+   font-size: 16px;
+   font-weight: bold;
+   margin-bottom: 5px;
+}
+.sell-button{
+    background:#00ffff;
+    color: rgb(12, 12, 12);
+    padding: 15px;
+    width: 100%;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transform: 0.3s;
+    margin-bottom: 10px;
+}
+.sell-button:hover{
+    background:#ff00ff;
+}
+.message{
+    margin-top: 10px;
+    font-size: 16px;
+    color: rgb(91, 230, 91);
+}
+.amount-table{
+  width: 100%;
+  border-collapse: collapse;
+  background: transparent;
+  margin-top: 0px;
+}
+.amount-table td {
+  margin-top: 0px;
+  text-align: center;
+  padding: 10px;
+  border: transparent;
+}
+.sell-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: transparent;
+  padding: 10px;
+  margin-right: 10px;
+}
+
+.sell-table th,
+.sell-table td {
+  padding: 10px;
+  text-align: center;
+  padding: 10px;
+}
+
+.sell-table th {
+  font-weight: bold;
+}
+
+.sell-table td {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}

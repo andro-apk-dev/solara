@@ -1,0 +1,75 @@
+.transfer-container{
+  display: flex;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.9);
+  gap: 20px;
+  width: 100%;
+  min-height: 100vh;
+  margin-top: 0;
+  flex-direction: row; /* 👈 Now side by side */
+  align-items: flex-start;
+  justify-content: center;
+}
+.transfer-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.8);
+  border-radius: 10px;
+}
+.transfer-right {
+  flex: 2;
+  background: rgba(0, 0, 0, 0.8);
+  padding: 20px;
+  border-radius: 10px;
+  overflow-x: auto;
+}
+.transfer-container h1{
+    font-size: 26px;
+    font-weight: bold;
+    padding: 10px;
+}
+.wallet-balance{
+    font-size: 16px;
+    font-weight: bold;
+    padding: 10px;
+}
+.transfer-form{
+  background: rgba(0, 0, 0, 0.9);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 350px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.transfer-form input{
+    padding: 10px;
+    border: 1px solid #ff00ff;
+    border-radius: 5px;
+    font-size: 15px;
+    max-width: 90%;
+    text-align: left;
+}
+.transfer-button{
+    color:#00ffff;
+    font-size: 16px;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    max-width: 95%;
+}
+.transfer-button:hover{
+    background-color: #ff00ff;
+}
+.status-message{
+    margin-top: 15px;
+    font-size: 16px;
+    color: #00ffff;
+    font-weight: bold;
+}
