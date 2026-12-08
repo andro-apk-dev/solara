@@ -1,9 +1,9 @@
 import emailjs from "emailjs-com";
 const senEmail=async(email,username,passcode)=>{
     try{
-        const serviceID="service_m9y3jqf";
-        const templateID="template_ewihubf";
-        const userID="9KLcmODWLRtuhFHB9";
+        const serviceID="service-id";//service_m9y3...
+        const templateID="template";//template_ew.....
+        const userID="userID";//9KLcmODWLRtuh....
         const templateParams={
             username:username,
             to_email:email,
