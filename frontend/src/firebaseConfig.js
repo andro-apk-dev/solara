@@ -11,12 +11,12 @@ import { getStorage} from "firebase/storage";
   appId: process.env.REACT_APP_FIREBASE_APP_ID
 };*/
 const firebaseConfig = {
-  apiKey: "AIzaSyABbGvmvzt1_LlRwkQT5hlJigmjnRF74aE",
-  authDomain: "solara-112d8.firebaseapp.com",
-  projectId: "solara-112d8",
-  storageBucket: "solara-112d8.firebasestorage.app",
-  messagingSenderId: "166037272267",
-  appId: "1:166037272267:web:0152feee08929004560d4e"
+  apiKey: "yor-api-key",
+  authDomain: "your-auth", //solara-12345678910.firebaseapp.com
+  projectId: "your-project-id",//solara-124564
+  storageBucket: "your-storage-bucket",//solara-124543cf.firebasestorage.app
+  messagingSenderId: "ID",//12454471366
+  appId: "app-id" //2:166037272267:web:0152feee0892
 };
 const app = initializeApp(firebaseConfig);
 const auth=getAuth(app);
