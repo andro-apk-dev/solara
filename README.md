@@ -1,4 +1,4 @@
-# solara
+<img width="1366" height="728" alt="screenshot" src="https://github.com/user-attachments/assets/3d3d99d9-f72d-4293-a33a-a5d70a456316" /># solara
 Solara - Empowering the Future with Renewable Energy
 
 Solara is designed to address these challenges by creating a decentralized renewable energy trading platform where every unit of energy is represented by a custom token called SLR. This token ensures standardized, secure, and efficient transactions between producers and consumers.
@@ -42,9 +42,14 @@ The scope of Solara includes:
 •	Energy tokenization: All energy units are represented by SLR tokens.
 •	Wallet management: Users can manage, send, and receive tokens securely.
 •	Transaction management: Smart contracts handle buy, sell, and transfer operations.
+
 •	Real-time event tracking: Users receive instant updates on token movements and transactions.
 
 Future Scope:
 •	Integration with IoT devices for real-time energy production data.
 •	Mobile applications for convenient access.
 •	Multi-chain support for global trading.
+
+<img width="1366" height="728" alt="screenshot" src="https://github.com/user-attachments/assets/2cfc9c97-fde7-456b-b872-0db5fdf71e96" />
+
+
