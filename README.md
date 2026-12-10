@@ -50,6 +50,4 @@ Future Scope:
 •	Mobile applications for convenient access.
 •	Multi-chain support for global trading.
 
-<img width="1366" height="728" alt="screenshot" src="https://github.com/user-attachments/assets/2cfc9c97-fde7-456b-b872-0db5fdf71e96" />
-
 
